@@ -1,0 +1,661 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@charset "utf-8";
+/*網站全域設定/＝＝＝＝＝*/
+/*
+  #2F4858 /*網站主要色系
+  #F7B733 /*網站輔助色系1
+  #A3C1AD; /*網站輔助色系2*/
+
+/*Main/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+/*字型*/
+* {
+    font-family: 'Jost', 'Noto Sans TC', sans-serif;
+    letter-spacing: 1px;
+}
+
+/*Header/＝＝＝＝＝*/
+.main_header_area{background: #F7B733;}
+.stellarnav > ul > li {margin-top: 10px;}
+.pageIndex .header_area {
+    position: absolute;
+    width: 100%;
+}
+.pageIndex .header_area.sticky {
+    position: fixed;}
+
+/*選單最大寬度設定*/
+.main_header_area .container {    max-width: 1400px;}
+
+/*header小icon按鈕隱藏*/
+.tp_links {display: none;}
+.me_tp_features {display: none;}
+
+/*深色背景*/
+#content_main, #content {background: #253540;}
+
+
+/*下拉箭頭顏色*/
+/*.stellarnav li.has-sub > a:after {border-top: 6px solid #9ac2eb;}*/
+
+/*箭頭替換*//*
+.stellarnav li.has-sub > a:after {
+    content: url(../vendor/pic03.eapple.com.tw/mp/arrow_b.svg);
+    margin-left: 0px;
+    border-left: 0px solid transparent;
+    border-right: 0px solid transparent;
+    border-top: 0px solid #898989;
+    position: static;
+    transform: translateY(0);
+}*/
+
+/*下拉*/
+/*.stellarnav li li {border: 1px #9cc3ed solid;}
+.stellarnav li li > a, .stellarnav li li.has-sub > a {color: #000; font-size:15px;}*/
+
+
+.navigation {    padding: 0px 0 0px 210px;}
+/*第一層*/
+.stellarnav > ul > li > a{
+    transition:all 0.3s;
+    padding: 0 16px 0 16px;
+    font-weight: 500;
+    margin-bottom: -4px;
+}
+.stellarnav > ul > li:hover > a{
+    color: #344858;
+    background: #ffc63b;
+    border-radius: 10px 10px 0 0;
+}
+/*第二層*/
+.stellarnav li li > a , .stellarnav li li.has-sub > a{
+    padding: 7px 5px;    
+    transition: all 0.3s;
+    font-size: 14px;
+    color: #344858;
+}
+.stellarnav li li:hover > a , .stellarnav li li.has-sub:hover > a{color: #fff;	padding-left:10px;border-color:#344858 ; background: #344858;}
+.stellarnav li li {border: 1px #efb935 solid;}
+
+
+/*SubMenu*/
+.shop_search_btn {    background: #2F4858;}
+.tp_links a{transition:all 0.3s;}
+.tp_links a:hover {    color: #2F4858;}
+
+/*隱藏購物車搜尋欄*//*
+.box_search{display:none;}
+/*隱藏購物車*//*
+.me_tp_features a.tp_btn_cart {display: none;}
+/*隱藏匯款通知*//*
+.me_tp_features a.tp_btn_notice{display: none;}
+/*隱藏選單按鈕連結*//*
+.tp_links{display: none;}
+/*隱藏購物車欄位*//*
+.me_tp_features {display: none;}
+
+
+/*選單漸變效果＝＝*/
+/*首頁固定選單 開啟後下方RWD 768對應標籤也需開啟*//*
+.pageIndex .header_area{position: fixed;    width: 100%;}
+
+/*Footer/＝＝＝＝＝*/
+.footer_info {    display: flex;    flex-wrap: wrap;    align-items: center;    justify-content: space-between;}
+.footer_menu {    display: grid;    grid-template-columns: repeat(auto-fit, minmax(min(110px,100%), 1fr));    gap: 5px;}/*footer按鈕最小寬度100px*/
+.footer_menu a {    margin: 0;	text-align: center;	padding: 5px;	transition: all 0.3s;}
+.footer_menu a:hover {
+    background: #384858;
+    border: 1px #efb935 solid;
+}
+.copy {    background: #efb935;    color: #384858;	border:none;}
+.copy a{    color: #384858;transition:all 0.3s;}
+.copy a:hover {
+    color: #384858;}
+.box_link a{transition:all 0.3s;}
+.box_link a:hover {    background: #2F4858;    color: #fff;}
+.footer {background: #344858;} 
+.footer_info li p {color: #e3e3e3;}   
+.footer_info li p a {
+    color: #e3e3e3;}
+.footer_menu a {border: 1px #838383 solid;
+    color: #e0e0e0;
+    background: #384858;
+    border-radius: 7px;}  
+.footer_logo a img {
+    width: 205px;
+}        
+
+/*footer icon按鈕隱藏*/
+.box_link {display: none;}
+
+/*footer第一顆按鈕影藏*/
+.footer_menu a:first-child {
+    display: none;
+}
+
+/*Logo/＝＝＝＝＝*/
+.nav-brand {    width: 100%;max-width: 185px;transition:all 0.3s;}
+.header_area .nav-brand {    transition: all 0.3s;}
+.header_area.sticky .nav-brand{}
+
+
+/*按鈕/＝＝＝＝＝*/
+.animated-arrow {    background: #2F4858; color: #;}
+
+/*大圖/＝＝＝＝＝*/
+/*預設解除背景輪播*/
+#content_main { margin:0;}
+.bannerindex { position:static; height:auto;}
+.swiper-banner { position:static; margin:0; height:auto;}
+.swiper-slide img { height:auto;}
+@media screen and (max-width: 768px) {
+.bannerindex { padding:0; margin:0;}
+}
+
+
+/*內頁BANNER 設定*/
+.banner {
+    background: url(../vendor/pic03.eapple.com.tw/qianguang/banner.jpg)center top;
+    height: 250px;
+    background-repeat: no-repeat;
+    padding: 75px 0;
+}
+
+.services_page .banner {display: none;}
+
+.banner h5 {
+    font-size: 35px;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 2px;
+    display: inline-block;
+}
+.banner.banC h5::after {
+    content: "CONTACT";
+    display: block;
+    font-size: 15px;
+    font-weight: 300;
+    color: #F6B632;
+    border-block: 1px solid #B7C9D5;
+}
+.banner.banblog h5::after {
+    content: "NEWS";
+    display: block;
+    font-size: 15px;
+    font-weight: 300;
+    color: #F6B632;
+    border-block: 1px solid #B7C9D5;
+}
+.banner.banE h5::after {
+    content: "WORKS";
+    display: block;
+    font-size: 15px;
+    font-weight: 300;
+    color: #F6B632;
+    border-block: 1px solid #B7C9D5;
+}
+.banner.banA {}
+.banner.banB {}
+.banner.banC {}
+.banner.banD {}
+.banner.banE {}
+.banner.banF {}
+.banner.banblog {}
+
+/*path*/
+.path {display: none;}
+
+/*Page/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+/*麵包屑＝＝*/
+.path p a:hover {    color: #2F4858;}
+/*頁碼＝＝*/
+.page {    width: 100%;    margin: 40px auto;    display: flex;    flex-wrap: wrap;    justify-content: center;    align-items: center;}
+.page li {    display: flex;    margin: 3px;    width: 30px;    height: 30px;    line-height:30px;    align-items: center;    justify-content: center;}
+.page li a {    display: block;    width: inherit;    height: inherit;    line-height: inherit;    padding: 0;    transition:all 0.3s;}
+.page strong, .page a:hover {    background: #2F4858;border: 1px solid #2F4858;}
+
+/*購物車/＝＝＝＝＝*/
+.prod_part {    width: 90%;}
+.products-list {    display: grid;    gap: 10px;    grid-template-columns: 1fr 1fr 1fr 1fr;}
+.products-list:before{content:none;}
+.products-list .item {    width: 100%;}
+
+/*購物車/外層＝＝*/
+/*顏色*/
+.products-list .more {    border: 1px solid #2F4858;    color: #2F4858;}
+.products-list .item a:hover .more {    background: #2F4858;}
+/*價格*/
+.products-list .price {    display: flex;    margin-bottom: 5px;    align-items: center;    justify-content: center;    flex-wrap: wrap;}
+.products-list .price b {    margin: 0 5px;    line-height: 180%;    text-align: center;color: #2F4858;}
+.products-list .price b.ori_price {    font-size: 14px;}
+
+/*外層版面*/
+.product_page .main_part {    width: 90%;	max-width: 1500px;}
+.product_page .show_content {    display: flex;    flex-wrap: wrap;    align-items: flex-start;    justify-content: space-between;}
+.product_page .products-list {    width: calc(100% - 280px);}
+.product-layer-two {    width: 250px;    margin: 0;}
+.product_info_page .product-layer-two {    display: none;}
+.product-layer-two li {    margin: 0;    width: 100%;padding: 0 10px;}
+.product-layer-two > li.active {    background: #f2f2f2;}
+.product-layer-two li.active a {    border: unset;border-bottom: 1px dotted #ccc;}
+/**/
+.product-layer-two li a {    color: #222;    border: none;    background: transparent;    transition: all 0.3s;    line-height: 200%;    transition: all 0.3s;}
+.product-layer-two > li > a {    border-bottom: 1px dotted #ccc;padding-left: 25px;}
+.product-layer-two li:hover > a , .product-layer-two li.active > a{color: #2F4858;}
+.product-layer-two li:hover > a:before , .product-layer-two li.active > a:before {background: #2F4858; color:#fff;}
+.product-layer-two > li > a:before {
+    border-radius: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 18px;
+    content: "＞";
+    color: #2F4858;
+    background: #f2f2f2;
+    width: 18px;
+    text-align: center;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: all 0.3s;
+    padding-left: 2px;
+    font-size: 13px;
+}
+/**/
+.product-layer-two li ul {    position: relative;padding-top: 1px;}
+.product-layer-two li li {    border: none;background: transparent;}
+.product-layer-two li li a{    background: transparent;}
+.product-layer-two li li:hover a{color: #2F4858;}
+
+/*hover到才顯示副選單 關掉↓*/
+.product-layer-two li li {    display: block;}
+
+/*購物車/內層＝＝*/
+.product_info_page .main_part {    width: 90%;}
+/*按鈕顏色*/
+.inquiry_a1{background: #F7B733;}
+.inquiry_a2{background: #bdab77;}
+.inquiry_a3{background: #2F4858;}
+.inquiry_a1:hover, .inquiry_a2:hover, .inquiry_a3:hover{background: #222;}
+.lastaction {    color: #2F4858;    background-color: #f2f2f2;}
+.nextaction {    background-color: #2F4858;}
+.lastPage {    background: #2F4858;}
+/*商品側邊規格*/
+.product_info li .txt_box {    color: #222222;    width: 100%;}
+.sidebarBtn .sp_price {   color: #F7B733;}
+.mobile_product_name{font-size: 24px;}
+/*相關推薦*/
+.prod_related h6 span:before{font-size: 28px;}
+
+
+/*文章管理/＝＝＝＝＝*/
+h4.blog_category_title{font-size: 28px;}
+h4.blog_category_title span{font-size: 24px;}
+/*文章管理/外層＝＝*/
+.module_i_news ul, .blog_subbox {    display: grid;    gap: 10px;}
+.module_i_news li , .subbox_item {    width: 100%;}
+.module_i_news li a , .subbox_item a {    padding: 5px;}
+.module_i_news li a:after , .subbox_item a:after{pointer-events:none;}
+.i_blog_le, .i_blog_ri , .blog_list_le , .blog_list_ri {    width: 100%;}
+.i_blog_le , .blog_list_le{    position: relative;    padding-bottom: 100%;    height: 0;}/*文章縮圖長寬比例，100% →100:100 = 1:1 正方形 */
+.i_blog_le img , .blog_list_le img{
+	display:block;
+    max-width: 100%;
+    min-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    -moz-object-fit: cover;
+    -ms-object-fit: cover;
+    -o-object-fit: cover;
+    -webkit-object-fit: cover;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);}
+
+.blog_page .main_part, .blog_in_page .main_part {max-width: 1400px;}
+h5.blog_le_t {color: #efb935;}
+.blog_le .accordion li .link a {
+    color: #cecece;
+}
+.blog_le .accordion {border: 1px #709ec5 solid;}
+.blog_search input[type=search] {
+    color: #fff !important;
+    border: solid 1px #799dc5;
+    border-radius: 15px;
+    background: #283540;
+}
+.blog_list_ri h5 {color: #fff;}
+.blog_list_ri em {color: #769ab9;}
+.blog_list_ri p {color: #c7c7c7;}
+.subbox_item a:after {
+    background: rgb(40 53 64 / 65%);
+    border: 1px #efb935 solid;
+}
+.subbox_item a:before {color: #e7bb37;}
+
+/*側邊*/
+.blog_le .accordion > li{transition:all 0.3s;}
+.blog_le .accordion > li:hover, .blog_le .accordion > li.on_this_category {    background: #2F4858 !important;}
+.submenu a:hover {    background: #F7B733;}
+/*首*/
+.module_i_news ul{width: 90%;	grid-template-columns:1fr 1fr 1fr 1fr;}
+/*功*/
+.blog_subbox{grid-template-columns:1fr 1fr 1fr;}
+.blog_subbox:before{content:none;}
+/*文章管理/內層＝＝*/
+.blog_back a.article_btn_back{background: #2F4858;}
+.blog_back a.article_btn_next {background: #4b6d8a;}
+.blog_back a.article_btn_prev{background: #4b6d8a;}  
+
+h4.blog_category_title {
+    color: #eee;}
+.blog_box_edit {
+    color: #fff;
+}    
+
+/*相簿/＝＝＝＝＝*/
+/*作品展示*/
+.work_page .main_part , .work_class_page .main_part, .work_info_page .main_part{    max-width: 1400px; width: 90%;    margin: 0 auto;}
+/*相簿管理*/
+.album_page .main_part , .album_class_page .main_part, .album_info_page .main_part{    max-width: 1400px; width: 90%;    margin: 0 auto;}
+/*版面*/
+ul.show-list, .other_subalbum, ul.pic-list {    display: grid;    grid-template-columns: 1fr 1fr 1fr;    gap: 20px;}
+ul.show-list:before , ul.pic-list:before{content:none;}
+.overlay {    z-index: 1;}
+.show-list .item , .other_subalbum li , .pic-list .item{width: 100%;margin:0;padding:5px;}
+.show-list .show_pic , .other_subalbum li a div , .pic-list .show_pic{    display: block;    position: relative;    overflow: hidden;    height: 0;}
+.show-list .show_pic , .other_subalbum li a div , .pic-list .show_pic    {    padding-bottom: 75%;}/*相簿圖片長寬比例，75% →100:75 = 4:3 */
+.show-list .show_pic img , .other_subalbum li a img, .pic-list .show_pic img{
+	display:block;
+    max-width: 100%;
+    min-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    -moz-object-fit: cover;
+    -ms-object-fit: cover;
+    -o-object-fit: cover;
+    -webkit-object-fit: cover;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);}
+
+.show-list .item:hover .show_name {    color: #efb935;}
+.other_album_choice li {    background: #2F4858;}
+.subalbum-menu h2{    color: #F7B733;font-size: 24px;}
+.other_subalbum li p {    margin-top: 10px;}
+.show-list .show_name {color: #eee;}
+.overlay {    background: rgb(40 53 64 / 60%);}
+.album_fixed_title {background: #283540; color: #fff;}
+
+/**/
+
+/*促銷方案/＝＝＝＝＝*/
+.news_part {    width: 90%;}
+.news_list ul li a:hover {    background: #f9f9f9;}
+.news_list ul li p:after {    background: #2F4858;    padding: 3px 5px;    border-radius: 5px;    color: #fff;}
+
+.other_promotion li a:hover:before , .other_promotion li a:hover:after {border-color:#2F4858;}
+
+/*聯絡我們/＝＝＝＝＝*/
+.contact_le_map a {    background: #2F4858;}
+.contact_form li.last cite {background: #283540;}
+.contact_le_map {
+    display: inline-block;
+    max-width: 250px;
+    width: 100%;
+}
+.blank_letter {
+    font-size: 25px;
+    color: #efb935;
+}
+.list_before, .contact_form {color: #eeeeee;}
+.list_before.info li {
+    padding-left: 0;
+}
+.list_before.info li a {color: #eee;}
+.TEL:before, .TEL2:before, .PHONE:before, .FAX:before, .TAXID:before, .MAIL:before, .ADD:before, .ADD2:before {padding-right: 9px;}
+.contact_content .information_left {
+    width: 100%;
+}
+.contact_form li input.noborder {
+    border: 1px #6790b1 solid;
+    background: #283540;
+    color: #fff;
+}
+.form select {
+    border: 1px #6790b1 solid;
+    background: #283540;
+    color: #fff;
+}
+.contact_form li textarea.noborder {
+    border: 1px #6790b1 solid;
+    background: #283540;
+    color: #fff;
+}
+.contact_content .information_right {
+    width: 100%;
+    padding-left: 0;
+    margin-top: 40px;
+}
+.contact_form li .form__label {
+    width: 83px;
+    text-align: left;
+}
+.contact_form {
+    margin-top: 60px;}
+.contact_form li.last blockquote {
+    color: #a8c9f6 !important;
+    border: 1px solid #587193;
+}
+
+
+/*會員/＝＝＝＝＝*/
+.send_simple{background-color: #2F4858;}
+.rewrite_simple{background-color: #F7B733;}
+.member_title p {    border-top: 2px #2F4858 solid;}
+.login_mem_submit{background: #2F4858;}
+.login_mem_other_link a{color: #2F4858;}
+.member_login_regist a{background: #2F4858;}
+.mem_regist_title_s {    background: #F7B733;    color: #fff;}
+
+/*購物車內頁footer會壞掉*/
+.TEL:before, .TEL2:before, .PHONE:before, .FAX:before, .TAXID:before, .MAIL:before, .ADD:before, .ADD2:before {
+    position: relative;
+    display: inline-block;
+    width: auto;
+    left: 0;
+    font-size: 14px;
+    font-weight: inherit;
+    letter-spacing: 1px;
+}
+
+
+
+/*RWD1200/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+@media screen and (max-width: 1200px) {
+/*購物車/＝＝＝＝＝*/
+.products-list {    grid-template-columns: 1fr 1fr 1fr;}
+}
+
+/*RWD1024/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+@media screen and (max-width: 1024px) {
+/*Header/＝＝＝＝＝*/
+.navigation {    padding: 0px;}
+.pageIndex .header_area {
+    position: relative;}
+.header_area.sticky .nav-header {
+    display: none;
+    transition: 0.6s;
+}
+.pageIndex .nav-header {
+    transition: 0.6s;
+}    
+.main_header_area {
+    background: #344858;
+}
+.stellarnav > ul > li > a {margin-bottom: 0;}
+.stellarnav > ul > li:hover > a {
+    color: #344858;
+    background: none;
+    border-radius: 0;
+}
+.stellarnav ul {
+    background: #efb935;
+}
+
+
+/*Logo/＝＝＝＝＝*/
+
+/*文章管理/＝＝＝＝＝*/
+.module_i_news ul{grid-template-columns:1fr 1fr;}
+
+/*購物車/＝＝＝＝＝*/
+.product_page .products-list {    grid-template-columns: 1fr 1fr;}
+
+}
+
+/*RWD980/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+@media screen and (max-width: 980px) {
+/*文章管理/＝＝＝＝＝*/
+.blog_subbox{grid-template-columns:1fr 1fr;}
+
+
+/*相簿/＝＝＝＝＝*/
+ul.show-list , .other_subalbum ,ul.pic-list{    display: grid;    grid-template-columns: 1fr 1fr;}
+
+}
+
+@media screen and (max-width: 960px) {
+    .subbox_item {
+        border-bottom: 1px #486176 solid;
+    }
+}
+
+/*RWD768/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+@media screen and (max-width: 768px) {
+/*選單漸變效果＝＝*/
+/*首頁固定選單*//*
+.pageIndex .header_area{position: position:relative;}
+
+/*側邊選單/＝＝＝＝＝*/
+.stellarnav li li > a , .stellarnav li li.has-sub > a{    padding: 10px;border-left:none;}
+.stellarnav li li:hover > a , .stellarnav li li.has-sub:hover > a{padding: 10px;border-color:transparent;}
+.stellarnav.mobile ul {background: #2f4858;}
+.stellarnav.mobile.right .close-menu, .stellarnav.mobile.left .close-menu {background: #eeb835; color: #fff;}
+.stellarnav .icon-close::after, .stellarnav .icon-close::before {border-bottom: solid 2px #fff;} 
+.stellarnav.mobile > ul > li {
+    border-bottom: 1px #f6b633 solid;}
+.stellarnav a.dd-toggle .icon-plus::before, .stellarnav a.dd-toggle .icon-plus::after {border-bottom: solid 2px #c9c9c9;}
+.stellarnav.mobile li.open {
+    background: #344858;}
+.stellarnav li li > a, .stellarnav li li.has-sub > a {color: #c6c6c6;}   
+.stellarnav.mobile > ul > li > a {
+    padding: 15px 43px 10px 10px;
+}
+.stellarnav.mobile > ul > li > a.dd-toggle {
+    padding: 12px;}
+.stellarnav.mobile {
+    background: #384858;
+    border-radius: 0 0 10px 0;
+}  
+.stellarnav.mobile > ul {
+    border-top: 0px solid rgba(255, 255, 255, .15);
+}  
+.stellarnav.mobile.right > ul, .stellarnav.mobile.left > ul  {
+    border-right: 0px #eee solid;
+}
+.stellarnav.mobile li a {
+    border-bottom: 0px solid rgba(255, 255, 255, .15);
+}
+.stellarnav > ul > li > a {
+    color: #ffffff;}
+.stellarnav > ul > li:hover > a {
+    color: #ffffff;}    
+
+/* header寬度 */
+.main_header_area .container {
+    max-width: 100%;
+}
+.nav-brand {max-width: 140px;}
+
+/*header漢堡按鈕*/
+.stellarnav .menu-toggle:after {color: #fff;}
+.stellarnav .menu-toggle span.bars span {background: #fff;}
+
+/*Logo/＝＝＝＝＝*/
+.nav-brand{ margin-top: 5px;}
+
+/*Footer/＝＝＝＝＝*/
+#to_top { bottom:60px;}
+#bottom_menu {display: block; }
+.footer.with_shopping_mode { padding:30px 0 60px; }
+.footer_info {    justify-content: center;}
+.footer_logo {    text-align: center;}
+.footer_logo {
+    margin-bottom: 0;
+}
+
+/*Banner/＝＝＝＝＝*/
+.banner h5{font-size: 28px;}
+.banner {    padding: 80px 0;}
+
+/*購物車/＝＝＝＝＝*/
+.products-list {    grid-template-columns: 1fr 1fr;}
+.product_page .products-list ,.product-layer-two {    width:100%;}
+.prod_related h6 span:before{font-size: 24px;}
+/*順序*/
+.product_page .products-list {    order: -1;}
+
+/*文章管理/＝＝＝＝＝*/
+h4.blog_category_title{font-size: 24px;}
+h4.blog_category_title span{font-size: 20px;}
+
+/*相簿/＝＝＝＝＝*/
+.mobile_product_name{font-size: 20px;}
+.subalbum-menu h2{    color: #F7B733;font-size: 20px;}
+
+}
+
+/*RWD600/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+@media screen and (max-width: 600px) {
+/*Footer/＝＝＝＝＝*/
+.box_link {    text-align: center;}
+.footer_logo a img {
+    width: 175px;
+}
+
+/*Banner/＝＝＝＝＝*/
+.banner {height: 200px; padding: 62px 0;}
+
+/*聯絡*/
+.contact_form li {
+    padding-left: 90px;
+}
+.contact_form li .form__label {margin-left: -90px;}
+.contact_content .information_right {padding-left: 10px;}
+
+/*購物車/＝＝＝＝＝*/
+.prod_related h6 span:before{font-size: 20px;}
+
+/*文章管理/＝＝＝＝＝*/
+.module_i_news ul , .blog_subbox{grid-template-columns:1fr;}
+h4.blog_category_title{font-size: 20px;}
+h4.blog_category_title span{font-size: 18px;}
+
+/*相簿/＝＝＝＝＝*/
+ul.show-list , .other_subalbum ,ul.pic-list{    display: grid;    grid-template-columns: 1fr;}
+.mobile_product_name{font-size: 18px;}
+.subalbum-menu h2{    font-size: 18px;}
+
+/*促銷方案/＝＝＝＝＝*/
+.news_list ul li p:after {    width: fit-content;    margin: 10px auto 0;}
+}
+
+/*RWD375/＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+@media screen and (max-width: 375px) {
+/*購物車/＝＝＝＝＝*/
+.products-list , .product_page .products-list  {    grid-template-columns: 1fr;}
+}
