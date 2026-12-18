@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sacredfgg-rgb.github.io/qianguang-paint/sitemap.xml
