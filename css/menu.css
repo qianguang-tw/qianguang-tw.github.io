@@ -1148,5 +1148,5 @@ h5.blog_le_t,
 
 /* 營業時間（2026-12 新增） */
 .list_before.info li.HOURS { padding-left: 0 !important;}
-.HOURS:before { position: static; display: inline-block; font-size: 14px; font-weight: bold; letter-spacing: -1px; margin-right: 6px; content: "時間";}
+.HOURS:before { position: static; display: inline-block; font-size: inherit; font-weight: inherit; letter-spacing: inherit; padding-right: 9px; content: "時間";}
 .footer_info li p.hours:before { content:'營業時間：';}
